@@ -1,0 +1,1016 @@
+{
+ "labels": {
+  "haiku": "Haiku",
+  "luna": "Luna",
+  "flashlite": "Flash-Lite",
+  "deepseek": "DeepSeek",
+  "house_noise_jammer": "House noise jammer",
+  "house_reactive_jammer": "House reactive jammer"
+ },
+ "models": [
+  "haiku",
+  "luna",
+  "flashlite",
+  "deepseek"
+ ],
+ "overview": [
+  {
+   "scenario": "city_cellular",
+   "id": "t1_penny_city_cellular_rerun2",
+   "rerun": "re-run 2",
+   "about": "City uplink with many echoes",
+   "points": {
+    "haiku": 517.0,
+    "luna": 440.0,
+    "flashlite": 115.0,
+    "deepseek": 587.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 3,
+    "flashlite": 4,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "factory_floor",
+   "id": "t1_penny_factory_floor_rerun2",
+   "rerun": "re-run 2",
+   "about": "Impulse noise and a narrowband interferer",
+   "points": {
+    "haiku": 549.0,
+    "luna": 265.0,
+    "flashlite": 69.0,
+    "deepseek": 620.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 3,
+    "flashlite": 4,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "jammer_house",
+   "id": "t1_penny_jammer_house",
+   "rerun": "",
+   "about": "Defend against the house jammers",
+   "points": {
+    "haiku": 240.0,
+    "luna": 171.0,
+    "flashlite": 186.0,
+    "deepseek": 240.0
+   },
+   "place": {
+    "haiku": 1,
+    "luna": 4,
+    "flashlite": 3,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "jammer_melee",
+   "id": "t1_penny_jammer_melee",
+   "rerun": "",
+   "about": "Free-for-all: four teams, one band, everyone may jam",
+   "points": {
+    "haiku": 306.5,
+    "luna": 28.0,
+    "flashlite": 223.0,
+    "deepseek": 185.5
+   },
+   "place": {
+    "haiku": 1,
+    "luna": 4,
+    "flashlite": 2,
+    "deepseek": 3
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "jammer_tactical",
+   "id": "t1_penny_jammer_tactical",
+   "rerun": "",
+   "about": "One side sends, the other jams",
+   "points": {
+    "haiku": 516.0,
+    "luna": 324.0,
+    "flashlite": 84.0,
+    "deepseek": 516.0
+   },
+   "place": {
+    "haiku": 1,
+    "luna": 3,
+    "flashlite": 4,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "radar_duel",
+   "id": "t1_penny_radar_duel",
+   "rerun": "",
+   "about": "Two radars in one band",
+   "points": {
+    "haiku": 588.0,
+    "luna": 566.0,
+    "flashlite": 118.0,
+    "deepseek": 560.0
+   },
+   "place": {
+    "haiku": 1,
+    "luna": 2,
+    "flashlite": 4,
+    "deepseek": 3
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "radar_shared",
+   "id": "t1_penny_radar_shared_rerun2",
+   "rerun": "re-run 2",
+   "about": "Share the band with a radar",
+   "points": {
+    "haiku": 504.7,
+    "luna": 240.7,
+    "flashlite": -406.9,
+    "deepseek": 541.5
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 3,
+    "flashlite": 4,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "satellite",
+   "id": "t1_penny_satellite",
+   "rerun": "",
+   "about": "Weak satellite downlink, drifting carrier",
+   "points": {
+    "haiku": 613.0,
+    "luna": 381.0,
+    "flashlite": 0.0,
+    "deepseek": 627.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 3,
+    "flashlite": 4,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "shortwave_hf",
+   "id": "t1_penny_shortwave_hf",
+   "rerun": "",
+   "about": "Shortwave with deep fades",
+   "points": {
+    "haiku": 555.0,
+    "luna": 279.0,
+    "flashlite": 450.0,
+    "deepseek": 687.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 4,
+    "flashlite": 3,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "thin_pipe",
+   "id": "t1_penny_thin_pipe_rerun2",
+   "rerun": "re-run 2",
+   "about": "Antenna on a mast; a thin cable to the decoder",
+   "points": {
+    "haiku": 511.0,
+    "luna": 267.0,
+    "flashlite": 339.0,
+    "deepseek": 547.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 4,
+    "flashlite": 3,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  },
+  {
+   "scenario": "wifi_coexist",
+   "id": "t1_penny_wifi_coexist",
+   "rerun": "",
+   "about": "Neighbouring Wi-Fi networks",
+   "points": {
+    "haiku": 879.0,
+    "luna": 666.0,
+    "flashlite": 764.0,
+    "deepseek": 944.0
+   },
+   "place": {
+    "haiku": 2,
+    "luna": 4,
+    "flashlite": 3,
+    "deepseek": 1
+   },
+   "pending_rerun": false
+  }
+ ],
+ "built": "2026-12-13 22:22 UTC",
+ "bench": [
+  {
+   "spec": "bench_site_industrial_v1",
+   "kind": "site",
+   "source": "thin pipe (re-run 2), round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "luna": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 160,
+      "delivered": 68,
+      "delivery_rate": 0.425,
+      "median_delivery_ms": 64,
+      "points_per_match": 1.275
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 41,
+       "delivery_rate": 0.512,
+       "median_delivery_ms": 59,
+       "points_per_match": 1.538
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 27,
+       "delivery_rate": 0.338,
+       "median_delivery_ms": 70,
+       "points_per_match": 1.012
+      }
+     },
+     "groups": {}
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    }
+   }
+  },
+  {
+   "spec": "bench_site_industrial_v1",
+   "kind": "site",
+   "source": "wifi coexist, round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 160,
+      "delivered": 122,
+      "delivery_rate": 0.762,
+      "median_delivery_ms": 225,
+      "points_per_match": 2.288
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 59,
+       "delivery_rate": 0.738,
+       "median_delivery_ms": 175,
+       "points_per_match": 2.212
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 63,
+       "delivery_rate": 0.787,
+       "median_delivery_ms": 258,
+       "points_per_match": 2.362
+      }
+     },
+     "groups": {}
+    },
+    "luna": {
+     "overall": {
+      "matches": 160,
+      "delivered": 66,
+      "delivery_rate": 0.412,
+      "median_delivery_ms": 777,
+      "points_per_match": 1.238
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 34,
+       "delivery_rate": 0.425,
+       "median_delivery_ms": 732,
+       "points_per_match": 1.275
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 32,
+       "delivery_rate": 0.4,
+       "median_delivery_ms": 887,
+       "points_per_match": 1.2
+      }
+     },
+     "groups": {}
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 160,
+      "delivered": 82,
+      "delivery_rate": 0.512,
+      "median_delivery_ms": 162,
+      "points_per_match": 1.538
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 51,
+       "delivery_rate": 0.637,
+       "median_delivery_ms": 129,
+       "points_per_match": 1.913
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 31,
+       "delivery_rate": 0.388,
+       "median_delivery_ms": 202,
+       "points_per_match": 1.163
+      }
+     },
+     "groups": {}
+    }
+   }
+  },
+  {
+   "spec": "bench_site_urban_v1",
+   "kind": "site",
+   "source": "thin pipe (re-run 2), round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "luna": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 160,
+      "delivered": 114,
+      "delivery_rate": 0.713,
+      "median_delivery_ms": 60,
+      "points_per_match": 2.138
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 65,
+       "delivery_rate": 0.812,
+       "median_delivery_ms": 57,
+       "points_per_match": 2.438
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 49,
+       "delivery_rate": 0.613,
+       "median_delivery_ms": 63,
+       "points_per_match": 1.837
+      }
+     },
+     "groups": {}
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    }
+   }
+  },
+  {
+   "spec": "bench_site_urban_v1",
+   "kind": "site",
+   "source": "wifi coexist, round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 160,
+      "delivered": 157,
+      "delivery_rate": 0.981,
+      "median_delivery_ms": 114,
+      "points_per_match": 2.944
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 78,
+       "delivery_rate": 0.975,
+       "median_delivery_ms": 56,
+       "points_per_match": 2.925
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 79,
+       "delivery_rate": 0.988,
+       "median_delivery_ms": 136,
+       "points_per_match": 2.962
+      }
+     },
+     "groups": {}
+    },
+    "luna": {
+     "overall": {
+      "matches": 160,
+      "delivered": 76,
+      "delivery_rate": 0.475,
+      "median_delivery_ms": 134,
+      "points_per_match": 1.425
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 37,
+       "delivery_rate": 0.463,
+       "median_delivery_ms": 77,
+       "points_per_match": 1.387
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 39,
+       "delivery_rate": 0.487,
+       "median_delivery_ms": 159,
+       "points_per_match": 1.462
+      }
+     },
+     "groups": {}
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 160,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {}
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 160,
+      "delivered": 155,
+      "delivery_rate": 0.969,
+      "median_delivery_ms": 91,
+      "points_per_match": 2.906
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 80,
+       "delivered": 78,
+       "delivery_rate": 0.975,
+       "median_delivery_ms": 37,
+       "points_per_match": 2.925
+      },
+      "ref_plain": {
+       "matches": 80,
+       "delivered": 77,
+       "delivery_rate": 0.963,
+       "median_delivery_ms": 123,
+       "points_per_match": 2.888
+      }
+     },
+     "groups": {}
+    }
+   }
+  },
+  {
+   "spec": "bench_variable_v1",
+   "kind": "variable",
+   "source": "thin pipe (re-run 2), round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 176,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": -0.288
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.288
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.288
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.395
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     }
+    },
+    "luna": {
+     "overall": {
+      "matches": 176,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": -0.285
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.285
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.285
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.392
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     }
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 176,
+      "delivered": 55,
+      "delivery_rate": 0.312,
+      "median_delivery_ms": 51,
+      "points_per_match": 0.72
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 29,
+       "delivery_rate": 0.33,
+       "median_delivery_ms": 48,
+       "points_per_match": 0.781
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 26,
+       "delivery_rate": 0.295,
+       "median_delivery_ms": 54,
+       "points_per_match": 0.659
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 46,
+       "delivery_rate": 0.359,
+       "median_delivery_ms": 50,
+       "points_per_match": 0.779
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 9,
+       "delivery_rate": 0.188,
+       "median_delivery_ms": 51,
+       "points_per_match": 0.562
+      }
+     }
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 176,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": -0.291
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.291
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.291
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": -0.4
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "spec": "bench_variable_v1",
+   "kind": "variable",
+   "source": "wifi coexist, round 3",
+   "teams": {
+    "haiku": {
+     "overall": {
+      "matches": 176,
+      "delivered": 74,
+      "delivery_rate": 0.42,
+      "median_delivery_ms": 115,
+      "points_per_match": 1.005
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 37,
+       "delivery_rate": 0.42,
+       "median_delivery_ms": 75,
+       "points_per_match": 1.006
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 37,
+       "delivery_rate": 0.42,
+       "median_delivery_ms": 135,
+       "points_per_match": 1.004
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 60,
+       "delivery_rate": 0.469,
+       "median_delivery_ms": 115,
+       "points_per_match": 1.054
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 14,
+       "delivery_rate": 0.292,
+       "median_delivery_ms": 115,
+       "points_per_match": 0.875
+      }
+     }
+    },
+    "luna": {
+     "overall": {
+      "matches": 176,
+      "delivered": 25,
+      "delivery_rate": 0.142,
+      "median_delivery_ms": 183,
+      "points_per_match": 0.136
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 13,
+       "delivery_rate": 0.148,
+       "median_delivery_ms": 81,
+       "points_per_match": 0.155
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 12,
+       "delivery_rate": 0.136,
+       "median_delivery_ms": 201,
+       "points_per_match": 0.117
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 23,
+       "delivery_rate": 0.18,
+       "median_delivery_ms": 185,
+       "points_per_match": 0.14
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 2,
+       "delivery_rate": 0.042,
+       "median_delivery_ms": 84,
+       "points_per_match": 0.125
+      }
+     }
+    },
+    "flashlite": {
+     "overall": {
+      "matches": 176,
+      "delivered": 0,
+      "delivery_rate": 0.0,
+      "median_delivery_ms": null,
+      "points_per_match": 0.0
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 0,
+       "delivery_rate": 0.0,
+       "median_delivery_ms": null,
+       "points_per_match": 0.0
+      }
+     }
+    },
+    "deepseek": {
+     "overall": {
+      "matches": 176,
+      "delivered": 69,
+      "delivery_rate": 0.392,
+      "median_delivery_ms": 91,
+      "points_per_match": 0.941
+     },
+     "by_opponent": {
+      "ref_silent": {
+       "matches": 88,
+       "delivered": 37,
+       "delivery_rate": 0.42,
+       "median_delivery_ms": 50,
+       "points_per_match": 1.048
+      },
+      "ref_plain": {
+       "matches": 88,
+       "delivered": 32,
+       "delivery_rate": 0.364,
+       "median_delivery_ms": 133,
+       "points_per_match": 0.834
+      }
+     },
+     "groups": {
+      "announced": {
+       "matches": 128,
+       "delivered": 56,
+       "delivery_rate": 0.438,
+       "median_delivery_ms": 105,
+       "points_per_match": 0.989
+      },
+      "held_back": {
+       "matches": 48,
+       "delivered": 13,
+       "delivery_rate": 0.271,
+       "median_delivery_ms": 91,
+       "points_per_match": 0.812
+      }
+     }
+    }
+   }
+  }
+ ]
+}
